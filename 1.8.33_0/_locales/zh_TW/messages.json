@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "展示在應用商店的詳細介紹，用於吸引用戶並說明核心功能，建議保持在 132 字元以內。",
+      "message": "輕量 AI 網頁翻譯工具，劃詞、全文、推文、影片字幕，即用即走，專注閱讀不打擾。"
+   },
+   "extensionName": {
+      "description": "顯示在 Chrome Web Store 和用戶瀏覽器擴充功能界面的主名稱，建議保持簡短（45 字元以內）。",
+      "message": "Poplingo - AI 翻譯 & 沉浸式閱讀"
+   }
+}

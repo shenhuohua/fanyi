@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "The detailed description shown in the Chrome Web Store to attract users and explain core features. Recommended to keep under 132 characters.",
+      "message": "Lightweight AI web translator: word, page, tweet, and subtitle translation. Pops up when needed, fades when done."
+   },
+   "extensionName": {
+      "description": "The main name of the extension displayed in the Chrome Web Store and the user's browser extension interface. Recommended to keep under 45 characters.",
+      "message": "Poplingo - AI Translation & Immersive Reading"
+   }
+}

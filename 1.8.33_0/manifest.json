@@ -1,0 +1,55 @@
+{
+   "action": {
+      "default_popup": "popup.html",
+      "default_title": "Default Popup Title"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "content-scripts/compose.js", "content-scripts/content.js", "content-scripts/floating-button.js", "content-scripts/fullpage.js", "content-scripts/link-preview.js", "content-scripts/paragraph.js", "content-scripts/selection-popup.js" ],
+      "match_about_blank": true,
+      "match_origin_as_fallback": true,
+      "matches": [ "http://*/*", "https://*/*" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "content-scripts/twitter.js" ],
+      "matches": [ "https://twitter.com/*", "https://x.com/*" ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "content-scripts/youtube-bridge.js" ],
+      "matches": [ "https://www.youtube.com/*", "https://youtu.be/*" ],
+      "run_at": "document_start",
+      "world": "MAIN"
+   }, {
+      "all_frames": true,
+      "css": [ "content-scripts/youtube-subtitle.css" ],
+      "js": [ "content-scripts/youtube-subtitle.js" ],
+      "matches": [ "https://www.youtube.com/*", "https://youtu.be/*" ],
+      "run_at": "document_end"
+   } ],
+   "default_locale": "zh_CN",
+   "description": "__MSG_extensionDescription__",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "icons/128.png",
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA6QlupHzEazUX+k571vnUr5qr7z1W/pg5Bmk24Qtfa36PhcE0D9kXV04o95JrXw/bLPvdypealZ05M6PBVvYjWwkjgfojjb6PY3/YN7e++v2JaShvadtMRQjvttoAEuR2L/nFsEH84SObeKsalvF/5MwNvWhIK+gE9c+5UWu0tXehVZgmZtcvNC/aB2zqP/kqPxZANb5txfVGkDupGu38E3BHC+M10PrPmSuQaqwS/HYNilf7ovlv4EYWjQtJ/ag2BKwSeGmTW6or9sye4zEZ+39nspET+HEWpTckh43nkMTRxShYOGIna8wHqXkXLIbomEicaUTpvOPpKu5SfBeO2wIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extensionName__",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "storage", "contextMenus", "declarativeNetRequest", "downloads", "alarms", "tabs" ],
+   "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+   "version": "1.8.33",
+   "web_accessible_resources": [ {
+      "matches": [ "https://*/*", "http://*/*" ],
+      "resources": [ "logo.svg", "logo-simple.svg", "assets/tailwind.css" ]
+   } ]
+}
